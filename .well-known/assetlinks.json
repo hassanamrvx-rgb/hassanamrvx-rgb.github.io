@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hassanamrvx.quran",
+    "sha256_cert_fingerprints": ["69:EB:66:2B:4C:30:AC:28:47:F1:B9:B1:5A:E5:7C:F0:CF:49:12:E6:2B:CE:47:67:2B:D6:0D:52:84:CF:CB:5A"]
+  }
+}]
